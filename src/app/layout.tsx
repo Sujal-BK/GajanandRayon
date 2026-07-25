@@ -39,9 +39,7 @@ export default function RootLayout({
       className={`${inter.variable} ${playfair.variable} h-full scroll-smooth`}
     >
       <body className="min-h-full bg-brand-cream text-brand-text font-sans flex flex-col">
-        <div className="overflow-x-hidden w-full min-h-screen flex flex-col">
-          {children}
-        </div>
+        {children}
       </body>
     </html>
   );

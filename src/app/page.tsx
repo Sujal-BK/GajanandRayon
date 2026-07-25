@@ -11,15 +11,17 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main className="flex-grow">
-        <Hero />
-        <About />
-        <Products />
-        <Quality />
-        <Gallery />
-        <Contact />
-      </main>
-      <Footer />
+      <div className="overflow-x-hidden w-full flex flex-col flex-grow">
+        <main className="flex-grow">
+          <Hero />
+          <About />
+          <Products />
+          <Quality />
+          <Gallery />
+          <Contact />
+        </main>
+        <Footer />
+      </div>
     </>
   );
 }
